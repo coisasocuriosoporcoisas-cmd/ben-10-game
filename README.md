@@ -8,6 +8,9 @@ O projeto foi criado com o objetivo de praticar conceitos de desenvolvimento web
 
 ---
 
+<img width="1680" height="875" alt="image" src="https://github.com/user-attachments/assets/be3c83ab-34e3-447d-acee-3d8499e15ac6" />
+
+
 ## Objetivo
 
 Controlar o personagem **Ben** e sobreviver pelo maior tempo possível, desviando dos obstáculos através de saltos.
